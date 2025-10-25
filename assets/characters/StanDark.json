@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-421,
+				111
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-324,
+				433
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Up",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-401,
+				290
+			],
+			"anim": "idle",
+			"fps": 22,
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-415,
+				266
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-223,
+				386
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Left",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-290,
+				400
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "usa",
+			"indices": [],
+			"name": "Usa"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/StanDark",
+	"position": [
+		-510,
+		350
+	],
+	"healthicon": "icon-standark",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		510,
+		-370
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

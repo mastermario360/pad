@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-421,
+				111
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				-324,
+				433
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				-401,
+				290
+			],
+			"loop": true,
+			"fps": 22,
+			"anim": "idle",
+			"indices": [],
+			"name": "Idle"
+		},
+		{
+			"offsets": [
+				-415,
+				266
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right"
+		},
+		{
+			"offsets": [
+				-223,
+				386
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				-403,
+				290
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "Elec",
+			"loop": false,
+			"name": "Elec"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/StanSmeth1",
+	"position": [
+		-510,
+		350
+	],
+	"healthicon": "icon-stan",
+	"flip_x": false,
+	"healthbar_colors": [
+		59,
+		83,
+		114
+	],
+	"camera_position": [
+		510,
+		-260
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

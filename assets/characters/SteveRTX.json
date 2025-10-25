@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-668,
+				84
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				-748,
+				149
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				-731,
+				126
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right"
+		},
+		{
+			"offsets": [
+				-598,
+				122
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-320,
+				370
+			],
+			"anim": "usa",
+			"fps": 24,
+			"name": "Usa",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-711,
+				130
+			],
+			"loop": false,
+			"fps": 22,
+			"anim": "idle",
+			"indices": [],
+			"name": "Idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SteveRemakeRTX2",
+	"position": [
+		-570,
+		310
+	],
+	"healthicon": "icon-steve",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		440,
+		-300
+	],
+	"sing_duration": 4,
+	"scale": 1.1
+}
